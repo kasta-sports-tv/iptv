@@ -116,8 +116,8 @@ player.titleBar.update({
   'description': "Skin for Videojs 8.10.x+"
 });
 const logoBase = {
-  image: "https://dl.dropbox.com/scl/fi/217ixl1mo86cz478fhogr/imgonline-com-ua-Resize-OWRTEtjW2KRyxbk.png?rlkey=snz3xno1firj88jpwk8vpy3kx",
-  url: "https://ko-fi.com/s/9194d0cea1",
+  image: "",
+  url: "",
   fadeDelay: null,
   hideOnReady: false,
   position: "top-right",
